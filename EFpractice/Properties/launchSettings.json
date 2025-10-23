@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EFpractice": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
